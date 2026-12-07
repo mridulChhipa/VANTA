@@ -1,0 +1,115 @@
+Channels:
+ - conda-forge
+Platform: win-64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: D:\envs\video
+
+  added / updated specs:
+    - ffmpeg
+    - python=3.12
+
+
+The following NEW packages will be INSTALLED:
+
+  aom                conda-forge/win-64::aom-3.15.3-pl5321h06fc181_0 
+  bzip2              conda-forge/win-64::bzip2-1.0.8-h0ad9c76_10 
+  ca-certificates    conda-forge/noarch::ca-certificates-2026.11.20-h4c7d964_0 
+  cairo              conda-forge/win-64::cairo-1.18.6-h26ed7c7_2 
+  ffmpeg             conda-forge/win-64::ffmpeg-9.1.0-gpl_h8daf787_901 
+  font-ttf-dejavu-s~ conda-forge/noarch::font-ttf-dejavu-sans-mono-2.37-hab24e00_0 
+  font-ttf-inconsol~ conda-forge/noarch::font-ttf-inconsolata-3.000-h77eed37_0 
+  font-ttf-source-c~ conda-forge/noarch::font-ttf-source-code-pro-2.038-h77eed37_0 
+  font-ttf-ubuntu    conda-forge/noarch::font-ttf-ubuntu-0.83-h77eed37_4 
+  fontconfig         conda-forge/win-64::fontconfig-2.18.4-hbf4c354_0 
+  fonts-conda-ecosy~ conda-forge/noarch::fonts-conda-ecosystem-1-0 
+  fonts-conda-forge  conda-forge/noarch::fonts-conda-forge-1-hc364b38_1 
+  freetype           conda-forge/win-64::freetype-2.15.0-h57928b3_0 
+  fribidi            conda-forge/win-64::fribidi-1.0.18-hfd05255_0 
+  gdk-pixbuf         conda-forge/win-64::gdk-pixbuf-2.44.8-haad7461_4 
+  glib               conda-forge/win-64::glib-2.90.2-h1b50a59_0 
+  glib-tools         conda-forge/win-64::glib-tools-2.90.2-h56b7753_0 
+  graphite2          conda-forge/win-64::graphite2-1.3.15-h5112557_1 
+  icu                conda-forge/win-64::icu-79.1-h5112557_0 
+  lame               conda-forge/win-64::lame-4.0-haf8efec_2 
+  lerc               conda-forge/win-64::lerc-4.3.0-hd936e49_0 
+  libbrotlicommon    conda-forge/win-64::libbrotlicommon-1.2.1-hf02afa3_1 
+  libbrotlidec       conda-forge/win-64::libbrotlidec-1.2.1-h84f9c24_1 
+  libbrotlienc       conda-forge/win-64::libbrotlienc-1.2.1-he2a975b_1 
+  libdav1d           conda-forge/win-64::libdav1d-1.5.5-h11686cb_0 
+  libdav1d7          conda-forge/win-64::libdav1d7-1.5.5-h7a3f0e1_0 
+  libdeflate         conda-forge/win-64::libdeflate-1.27-h22eda64_0 
+  libexpat           conda-forge/win-64::libexpat-2.11.0-h5461014_0 
+  libffi             conda-forge/win-64::libffi-3.7.0-h3d046cb_1 
+  libfreetype        conda-forge/win-64::libfreetype-2.15.0-h57928b3_0 
+  libfreetype6       conda-forge/win-64::libfreetype6-2.15.0-h4182333_0 
+  libglib            conda-forge/win-64::libglib-2.90.2-h7c262e9_0 
+  libharfbuzz        conda-forge/win-64::libharfbuzz-15.2.0-h9acc90c_0 
+  libharfbuzz-devel  conda-forge/win-64::libharfbuzz-devel-15.2.0-h9acc90c_0 
+  libhwy             conda-forge/win-64::libhwy-1.4.0-h2419aca_2 
+  libiconv           conda-forge/win-64::libiconv-1.18-hc1393d2_3 
+  libintl            conda-forge/win-64::libintl-0.22.5-h5728263_4 
+  libintl-devel      conda-forge/win-64::libintl-devel-0.22.5-h5728263_4 
+  libjpeg-turbo      conda-forge/win-64::libjpeg-turbo-3.2.1-hfd05255_0 
+  libjxl             conda-forge/win-64::libjxl-0.13.0-h932607e_0 
+  liblzma            conda-forge/win-64::liblzma-5.8.5-h6590445_0 
+  libogg             conda-forge/win-64::libogg-1.3.5-h7a3f0e1_2 
+  libopus            conda-forge/win-64::libopus-1.6.1-h6a83c73_1 
+  libpango           conda-forge/win-64::libpango-1.58.2-h02b4fad_3 
+  libpango-devel     conda-forge/win-64::libpango-devel-1.58.2-h7637d1b_3 
+  libpng             conda-forge/win-64::libpng-1.6.59-hdc8cecf_0 
+  libpython          conda-forge/win-64::libpython-3.12.16-hfb4101e_0_cpython 
+  librsvg            conda-forge/win-64::librsvg-2.62.4-h5506a08_0 
+  libsqlite          conda-forge/win-64::libsqlite-3.54.1-hf5d6505_101 
+  libtiff            conda-forge/win-64::libtiff-4.7.2-h6a3b6d3_4 
+  libusb             conda-forge/win-64::libusb-1.0.30-h6a83c73_1 
+  libvorbis          conda-forge/win-64::libvorbis-1.3.7-hf8ca554_3 
+  libvulkan-loader   conda-forge/win-64::libvulkan-loader-1.4.363.0-h477610d_0 
+  libwebp-base       conda-forge/win-64::libwebp-base-1.6.0-h4d5522a_1 
+  libxml2            conda-forge/win-64::libxml2-2.15.4-hf08daa0_2 
+  libxml2-16         conda-forge/win-64::libxml2-16-2.15.4-hff74698_2 
+  libzlib            conda-forge/win-64::libzlib-1.3.2-h6590445_4 
+  mpg123             conda-forge/win-64::mpg123-1.34.1-h07a87b9_0 
+  openh264           conda-forge/win-64::openh264-2.7.0-h1eab103_0 
+  openssl            conda-forge/win-64::openssl-3.6.5-hf411b9b_0 
+  packaging          conda-forge/noarch::packaging-26.4-pyhc364b38_0 
+  pango              conda-forge/win-64::pango-1.58.2-h4350c2a_3 
+  pcre2              conda-forge/win-64::pcre2-10.49-h8466c1e_0 
+  pip                conda-forge/noarch::pip-26.3-pyh8b19718_0 
+  pixman             conda-forge/win-64::pixman-0.46.4-h5112557_3 
+  python             conda-forge/win-64::python-3.12.16-hb12b558_0_cpython 
+  sdl2               conda-forge/win-64::sdl2-2.32.56-h5112557_1 
+  sdl3               conda-forge/win-64::sdl3-3.4.22-he7359fe_0 
+  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 
+  svt-av1            conda-forge/win-64::svt-av1-4.3.0-hac47afa_0 
+  tk                 conda-forge/win-64::tk-8.6.13-h967ab96_4 
+  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 
+  ucrt               conda-forge/win-64::ucrt-10.0.26100.0-h57928b3_0 
+  vc                 conda-forge/win-64::vc-14.5-h17caf24_45 
+  vc14_runtime       conda-forge/win-64::vc14_runtime-14.52.37029-hfcedb63_45 
+  vcomp14            conda-forge/win-64::vcomp14-14.52.37029-h54d7a3b_45 
+  wheel              conda-forge/noarch::wheel-0.48.0-pyhd8ed1ab_0 
+  x264               conda-forge/win-64::x264-1!164.3095-pl5321h71a6e3e_3 
+  x265               conda-forge/win-64::x265-3.5-h3ee6617_4 
+  zlib               conda-forge/win-64::zlib-1.3.2-h6590445_4 
+  zstd               conda-forge/win-64::zstd-1.6.0-h49982e4_0 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: - \ | / done
+Verifying transaction: \ | / - \ | / - \ | / - \ | / - \ | / done
+Executing transaction: \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - 
+\ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ done
+#
+# To activate this environment, use
+#
+#     $ conda activate D:\envs\video
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+

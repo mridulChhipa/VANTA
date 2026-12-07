@@ -1,0 +1,231 @@
+{
+ "source": "C:/Users/mridu/Videos/2026-12-07 18-20-44.mp4",
+ "fps": 30,
+ "note": "Times are seconds in the original recording. speed 2 = shown at 2x with a label. Captions come from VANTA traces (data/video/take_traces.json).",
+ "segments": [
+  [
+   0.0,
+   16.4,
+   1
+  ],
+  [
+   27.3,
+   38.0,
+   1
+  ],
+  [
+   70.6,
+   88.5,
+   1
+  ],
+  [
+   99.0,
+   110.0,
+   1
+  ],
+  [
+   141.5,
+   146.3,
+   1
+  ],
+  [
+   156.4,
+   164.0,
+   1
+  ],
+  [
+   166.0,
+   176.5,
+   1
+  ],
+  [
+   177.4,
+   192.5,
+   1
+  ],
+  [
+   202.3,
+   232.3,
+   1
+  ],
+  [
+   232.3,
+   238.6,
+   1
+  ],
+  [
+   238.6,
+   249.6,
+   2
+  ],
+  [
+   249.6,
+   258.6,
+   1
+  ],
+  [
+   258.6,
+   265.0,
+   2
+  ],
+  [
+   265.0,
+   268.8,
+   1
+  ],
+  [
+   281.0,
+   287.2,
+   1
+  ],
+  [
+   287.2,
+   299.0,
+   2
+  ],
+  [
+   299.0,
+   302.8,
+   1
+  ],
+  [
+   312.0,
+   323.6,
+   1
+  ]
+ ],
+ "full_blur": [
+  [
+   103.0,
+   109.2
+  ]
+ ],
+ "captions": [
+  {
+   "said": 31.0,
+   "done": 34.6,
+   "text": "Open my courses folder",
+   "path": "LOCAL",
+   "ms": 1306
+  },
+  {
+   "said": 71.6,
+   "done": 75.6,
+   "text": "Set speaker volume to 3%",
+   "path": "LOCAL",
+   "ms": 1159
+  },
+  {
+   "said": 76.2,
+   "done": 82.6,
+   "text": "Open VS Code with the scrapers project",
+   "path": "LOCAL",
+   "ms": 1125
+  },
+  {
+   "said": 100.4,
+   "done": 102.6,
+   "text": "Switch to Comet",
+   "path": "LOCAL",
+   "ms": 1155
+  },
+  {
+   "said": 106.7,
+   "done": 108.6,
+   "text": "Switch to VS Code",
+   "path": "LOCAL",
+   "ms": 1087
+  },
+  {
+   "said": 159.7,
+   "done": 161.6,
+   "text": "Switch to terminal",
+   "path": "LOCAL",
+   "ms": 1093
+  },
+  {
+   "said": 166.4,
+   "done": 170.6,
+   "text": "Type hello world  (no target, so it goes to the agent)",
+   "path": "CLOUD",
+   "ms": 3511,
+   "llm": 1
+  },
+  {
+   "said": 177.8,
+   "done": 180.6,
+   "text": "Type in Claude Code: Hello World",
+   "path": "LOCAL",
+   "ms": 1162
+  },
+  {
+   "said": 183.5,
+   "done": 189.6,
+   "text": "Type in Claude Code: Add a feature to the scrapers agent",
+   "path": "LOCAL",
+   "ms": 1216
+  },
+  {
+   "said": 235.1,
+   "done": 250.6,
+   "text": "Play lofi music on YouTube in Comet",
+   "path": "CLOUD",
+   "ms": 13183,
+   "llm": 3
+  },
+  {
+   "said": 254.0,
+   "done": 265.6,
+   "text": "Play Right Now by Akon on YouTube in Comet",
+   "path": "CLOUD",
+   "ms": 8551,
+   "llm": 3
+  },
+  {
+   "said": 282.5,
+   "done": 299.6,
+   "text": "Set the YouTube video volume to 100%",
+   "path": "CLOUD",
+   "ms": 14137,
+   "llm": 2
+  }
+ ],
+ "title": [
+  "VANTA",
+  "A hands-free voice layer for Windows",
+  "Prototype · every number on screen is measured"
+ ],
+ "end": [
+  "VANTA",
+  "Fast path: wake word, Whisper and OS calls run on this laptop",
+  "Agent: Gemini Flash-Lite, text only, never screenshots",
+  "Private text on screen is blurred"
+ ],
+ "region_blur": [
+  [
+   33.5,
+   43.5,
+   0,
+   215,
+   1600,
+   805
+  ],
+  [
+   83.0,
+   88.6,
+   48,
+   40,
+   422,
+   970
+  ],
+  [
+   86.5,
+   89.0,
+   1490,
+   650,
+   130,
+   60
+  ]
+ ],
+ "region_blur_note": "[t0, t1, x, y, w, h]: Courses Explorer contents; Scrapers file tree; one Wi-Fi name (found by residuals.py)"
+}

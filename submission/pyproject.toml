@@ -1,0 +1,42 @@
+[project]
+name = "vanta-demo"
+version = "0.1.0"
+description = "Hands-free voice layer for Windows: tonight's submission build"
+requires-python = ">=3.12,<3.13"
+# Dependencies are added step by step (B2, B3, B5) and pinned in requirements.lock via:
+#   uv pip compile pyproject.toml -o requirements.lock
+#   uv pip install -r requirements.lock --python D:\envs\vanta-submit\python.exe
+dependencies = [
+  # B2 Perception Lab mini
+  "comtypes>=1.5",                 # raw UI Automation COM (O3)
+  "pywin32>=308",                  # window handles, DPI, focus
+  "psutil>=6",                     # O1 battery, process info
+  "pycaw>=20240316",               # O1 audio endpoints and volumes
+  "mss>=10",                       # O7 screen capture
+  "websockets>=14",                # O5 raw CDP
+  "tiktoken>=0.9",                 # token counts (o200k)
+  "pyyaml>=6",
+  "winrt-runtime>=3",
+  "winrt-Windows.Foundation>=3",
+  "winrt-Windows.Foundation.Collections>=3",
+  "winrt-Windows.Media.Ocr>=3",    # O7 Windows OCR
+  "winrt-Windows.Graphics.Imaging>=3",
+  "winrt-Windows.Storage.Streams>=3",
+  "winrt-Windows.Globalization>=3",
+  "pytest>=8",
+  # B3 voice fast path
+  "faster-whisper>=1.2.1",         # local STT on the GPU (CTranslate2); bundles Silero VAD as ONNX
+  "onnxruntime>=1.20",             # Silero VAD + openWakeWord inference (CPU)
+  "sounddevice>=0.5",              # mic capture (WASAPI/MME via PortAudio)
+  "numpy>=1.26",
+  "pyttsx3>=2.98",                 # Windows SAPI voice (tonight); mic muted while it speaks
+  "tqdm>=4",                       # openwakeword runtime import
+  "requests>=2",                   # openwakeword model download
+  # B5 agent path
+  "openai>=1.60",                  # one client for Gemini's and Groq's OpenAI-compatible endpoints
+]
+# openwakeword is installed from requirements-nodeps.txt with --no-deps (its metadata pulls scipy/scikit-learn,
+# which inference doesn't use):  uv pip install --no-deps openwakeword==0.6.0
+
+[tool.setuptools]
+packages = { find = { include = ["vanta_demo*"] } }

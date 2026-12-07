@@ -1,0 +1,54 @@
+# Perception Lab mini: three scenarios (SPEC "Today's submission build").
+# targets: hand-labelled elements a task needs. A target is "hit" when a kept element's role
+# matches `role` (regex; omitted = any role) AND its name or value matches `name` (regex).
+# OCR lines have role "text", so they can only hit targets without a role constraint.
+
+youtube:
+  title: YouTube video playing in Comet (agent profile), with 2 other tabs
+  window: {process: comet.exe, title: "YouTube"}
+  cdp_url: "youtube.com/watch"
+  setup_urls:
+    - "https://www.youtube.com/results?search_query=lofi+hip+hop"
+    - "https://en.wikipedia.org/wiki/Lo-fi_music"
+    - "https://news.ycombinator.com/"
+  setup_note: Click a video in the YouTube tab and let it play, then run the lab.
+  targets:
+    - {id: play/pause button, role: "button", name: "(?i)^(play|pause)\\b"}
+    - {id: mute button, role: "button", name: "(?i)\\b(un)?mute\\b"}
+    - {id: volume slider, role: "slider", name: "(?i)volume"}
+    - {id: seek bar, role: "slider", name: "(?i)seek|progress"}
+    - {id: settings button, role: "button", name: "(?i)^settings"}
+    - {id: full screen button, role: "button", name: "(?i)full ?screen"}
+    - {id: next video button, role: "(button|link)", name: "(?i)^next"}
+    - {id: search box, role: "(edit|combobox|searchbox|textbox)", name: "(?i)search"}
+    - {id: subscribe button, role: "button", name: "(?i)subscribe"}
+    - {id: volume level (any form), name: "(?i)volume"}
+
+explorer:
+  title: File Explorer open at Documents
+  window: {process: explorer.exe, title: "Documents"}
+  setup_cmd: ["explorer.exe", "shell:Personal"]
+  targets:
+    - {id: back button, role: "button", name: "(?i)^back"}
+    - {id: address bar, role: "(edit|toolbar|splitbutton|combobox|button)", name: "(?i)address"}
+    - {id: search box, role: "(edit|combobox|searchbox)", name: "(?i)search"}
+    - {id: New button, role: "(button|splitbutton|menuitem)", name: "(?i)^new"}
+    - {id: Sort button, role: "(button|splitbutton|menuitem)", name: "(?i)^sort"}
+    - {id: View button, role: "(button|splitbutton|menuitem)", name: "(?i)^view"}
+    - {id: file list, role: "(list|datagrid|table)", name: "(?i)items view|items"}
+    - {id: nav pane Documents, role: "treeitem", name: "(?i)^documents$"}
+    - {id: Documents text (any form), name: "(?i)documents"}
+
+vscode:
+  title: VS Code with a project open and the terminal panel showing
+  window: {process: Code.exe, title: "Visual Studio Code"}
+  setup_note: Open a project in VS Code and show the terminal (Ctrl+`), then run the lab.
+  targets:
+    - {id: Explorer view, role: "(tabitem|button|tab|radiobutton)", name: "(?i)^explorer"}
+    - {id: Search view, role: "(tabitem|button|tab|radiobutton)", name: "(?i)^search"}
+    - {id: Source Control view, role: "(tabitem|button|tab|radiobutton)", name: "(?i)source control"}
+    - {id: terminal input, role: "(edit|document|textbox|group|pane)", name: "(?i)terminal"}
+    - {id: editor tab, role: "(tabitem|tab)", name: "\\.\\w+"}
+    - {id: file tree item, role: "(treeitem|listitem)", name: "."}
+    - {id: status bar branch, role: "(button|link|text)", name: "(?i)(branch|main|master|git)"}
+    - {id: Terminal text (any form), name: "(?i)terminal"}

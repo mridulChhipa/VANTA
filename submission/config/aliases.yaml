@@ -1,0 +1,37 @@
+# Personal context for the fast path (O11). Edit freely; read at startup.
+
+# D1: spoken alias -> folder.
+folders:
+  courses: "D:/mridul/Courses"
+  downloads: "~/Downloads"
+  documents: "~/Documents"
+
+# D2: spoken device word -> substring of the Windows output device name.
+# `python -m vanta_demo.voice.listen --devices` prints your device names.
+audio_devices:
+  speaker: "Speakers"
+  headset: "Headset"
+  headphone: "Headphones"
+
+# Spoken app name -> how to find its window. `title` and `process` are regexes; both must match.
+# Order matters: the first window (topmost) that matches wins.
+windows:
+  # Claude Code in a terminal whose title mentions Claude; else the Claude Code panel inside VS Code
+  # (click its prompt box once before the demo, so typed text lands there).
+  claude code: {title: "(?i)claude", process: "(?i)^(WindowsTerminal|Code|cmd|powershell|pwsh|wezterm-gui|alacritty)\\.exe$"}
+  claude code (vs code): {process: "(?i)^Code\\.exe$"}
+  vs code: {process: "(?i)^Code\\.exe$"}
+  code: {process: "(?i)^Code\\.exe$"}
+  comet: {process: "(?i)^comet\\.exe$"}
+  browser: {process: "(?i)^comet\\.exe$"}
+  youtube: {title: "(?i)youtube", process: "(?i)^comet\\.exe$"}
+  file explorer: {process: "(?i)^explorer\\.exe$"}
+  explorer: {process: "(?i)^explorer\\.exe$"}
+  terminal: {process: "(?i)^WindowsTerminal\\.exe$"}
+
+# D6: "Type this into <target>: <text>" — targets you can dictate into (keys of `windows`).
+dictate_targets:
+  claude code: claude code
+  vs code: vs code
+  terminal: terminal
+  comet: comet

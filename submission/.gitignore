@@ -1,0 +1,9 @@
+# secrets
+.env
+# captured screen data, voice recordings, browser profile, reports, models
+data/
+*.wav
+# python
+__pycache__/
+*.pyc
+.pytest_cache/

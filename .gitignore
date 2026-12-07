@@ -1,0 +1,43 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# captured screen data, voice recordings, browser profiles, reports, models (never commit)
+data/
+**/data/
+*.wav
+*.mp3
+*.m4a
+
+# screen recordings and videos (raw takes show unblurred private info)
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.avi
+
+# model weights
+*.onnx
+*.bin
+*.safetensors
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# logs
+*.log
